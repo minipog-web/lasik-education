@@ -25,7 +25,7 @@
 
   // Ensure all authoritative tracking IDs are configured
   var TRACKING_CONFIGS = {
-    ga4: 'G-71SK3LQF49',
+    ga4: 'GT-WKTZM5GN',
     gadsPrimary: 'AW-18197167741',
     gadsConversion: 'AW-17962563730'
   };

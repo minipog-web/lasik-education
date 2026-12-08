@@ -1,18 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-71SK3LQF49');
-      gtag('config', 'GT-WKTZM5GN');
-      gtag('config', 'AW-18197167741');
-      gtag('config', 'AW-17962563730');
-    </script>
+    <meta charset="UTF-8" />
 
     <!-- Performance & Preconnect Hints -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,8 +10,6 @@
     <link rel="preconnect" href="https://cdn.callrail.com" crossorigin />
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="https://cdn.callrail.com" />
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2" />
     <link rel="alternate icon" type="image/png" href="./assets/marano-logo-dw0rx_0b.png" />
@@ -46,7 +33,10 @@
     <meta name="twitter:image" content="https://lasik.maranoeye.com/assets/hero_wavefront_iris.webp?v=2" />
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet"></noscript>
     
     <link rel="stylesheet" href="./assets/index-DhXpI4H_.css?v=29">
 
@@ -109,14 +99,14 @@
         --border-gold-focus: rgba(226, 184, 87, 0.65);
         --accent-gold: #e2b857;
         --accent-gold-light: #f3d489;
-        --accent-cyan: #00f0ff;
-        --accent-emerald: #10b981;
+        --accent-cyan: #38bdf8;
+        --accent-emerald: #e2b857;
         --text-primary: #ffffff;
         --text-secondary: #e2e8f0;
-        --text-muted: #94a3b8;
-        --font-serif: 'Plus Jakarta Sans', 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --text-muted: #b4c2d4;
+        --font-serif: 'Playfair Display', Georgia, serif;
         --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-        --font-display: 'Outfit', system-ui, sans-serif;
+        --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
       }
 
       body {
@@ -1835,7 +1825,54 @@
         color: #94a3b8;
       }
     </style>
-    <link rel="stylesheet" href="./assets/custom-styles.css?v=195">
+    <link rel="stylesheet" href="./assets/custom-styles.css?v=203">
+    <!-- Google Tag Manager / Telemetry Architecture (Consolidated under GT-WKTZM5GN) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GT-WKTZM5GN', {
+        cookie_domain: 'lasik.maranoeye.com',
+        cookie_prefix: 'mec_lasik',
+        cookie_flags: 'SameSite=None;Secure'
+      });
+      gtag('config', 'AW-18197167741');
+      gtag('config', 'AW-17962563730');
+
+      // Defer non-critical telemetry script loading until after user interaction or requestIdleCallback
+      (function() {
+        var telemetryLoaded = false;
+        function loadTelemetry() {
+          if (telemetryLoaded) return;
+          telemetryLoaded = true;
+          var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+          for (var i = 0; i < events.length; i++) {
+            window.removeEventListener(events[i], loadTelemetry, { passive: true });
+          }
+          var gtmScript = document.createElement('script');
+          gtmScript.async = true;
+          gtmScript.src = 'https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN';
+          document.head.appendChild(gtmScript);
+        }
+
+        var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+        for (var i = 0; i < events.length; i++) {
+          window.addEventListener(events[i], loadTelemetry, { once: true, passive: true });
+        }
+
+        if ('requestIdleCallback' in window) {
+          window.addEventListener('DOMContentLoaded', function() {
+            window.requestIdleCallback(function() {
+              setTimeout(loadTelemetry, 1500);
+            }, { timeout: 3500 });
+          });
+        } else {
+          window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(loadTelemetry, 2500);
+          });
+        }
+      })();
+    </script>
   </head>
   <body>
     <!-- Persistent Floating Navbar (Matches index.html) -->
@@ -1881,7 +1918,7 @@
         <span class="superiority-eyebrow">PATIENT EDUCATION &bull; DUAL-LASER PRECISION &bull; 3D CUSTOM MAPPING</span>
         <h1 class="editorial-page-title">
           How Custom LASIK Works <br />
-          <span class="editorial-italic-accent hero-deepdive-subtitle">Understanding How Eyes Focus Light, Astigmatism, and Laser Vision Correction</span>
+          <span class="editorial-italic-accent hero-deepdive-subtitle">Understanding Focus, Astigmatism and Laser Vision Correction</span>
         </h1>
         <p class="editorial-page-lead">
           Traditional glasses and older laser treatments only correct general vision problems. At Marano Eye Care, our CustomVue® system creates a detailed 3D digital map of your eye's unique curves. Using gentle, heat-free laser pulses, it smooths microscopic surface imperfections, delivering sharp, high-definition vision day and night.
@@ -2307,11 +2344,11 @@
             <ul class="pillar-bullets">
               <li>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#f3cf7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Personalized Optical Map:</strong> Measures corneal topography and internal optics with 25× greater precision than subjective phoropter testing.</span>
+                <span><strong>Personalized Optical Map:</strong> Measures your cornea's surface and internal focus with 25× greater precision than a standard lens-flipping exam ("which is clearer, 1 or 2?").</span>
               </li>
               <li>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#f3cf7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Direct Digital Transfer:</strong> Directly encodes your individual wavefront aberration map into the excimer laser delivery system.</span>
+                <span><strong>Direct Digital Transfer:</strong> Sends your custom 3D eye map directly to the laser to guide your vision correction.</span>
               </li>
             </ul>
           </article>
@@ -2333,7 +2370,7 @@
               </li>
               <li>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Automated Safety Shut-Off:</strong> Instantly suspends laser emission if involuntary saccadic movement exceeds calibrated safety thresholds.</span>
+                <span><strong>Automated Safety Shut-Off:</strong> Instantly pauses the laser if even the tiniest involuntary eye movement moves outside the safe zone.</span>
               </li>
             </ul>
           </article>
@@ -2346,12 +2383,12 @@
             </div>
             <h3 class="pillar-title">iFS® Blade-Free Laser Flap Creation</h3>
             <p class="pillar-desc">
-              Conventional techniques historically utilized an oscillating mechanical microkeratome blade. At Marano Eye Care, flap creation is strictly 100% blade-free, employing femtosecond infrared laser pulses to separate tissue at a predetermined microscopic depth.
+              Older techniques used a handheld oscillating metal blade (called a microkeratome). At Marano Eye Care, flap creation is 100% blade-free—using ultra-fast pulses of light (a femtosecond laser) to create a layer of tiny bubbles at an exact, uniform depth.
             </p>
             <ul class="pillar-bullets">
               <li>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><strong>Inverted Beveled Architecture:</strong> Beveled flap edges create a secure interlocking seal that promotes rapid biomechanical stabilization.</span>
+                <span><strong>Puzzle-Piece Edge Design:</strong> Angled flap edges fit right back into place like a puzzle piece for a fast, secure natural seal.</span>
               </li>
               <li>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -2368,7 +2405,7 @@
             </div>
             <h3 class="pillar-title">STAR S4 IR® Cool Light Reshaping</h3>
             <p class="pillar-desc">
-              Our excimer laser operates via non-thermal 193 nm ultraviolet light pulses. Because no heat is generated, adjacent stroma remains pristine and unaffected while microscopic tissue bonds are gently vaporized at the sub-micron scale.
+              Our cool-beam excimer laser uses non-thermal ultraviolet light pulses. Because zero heat is generated, the surrounding corneal tissue stays completely cool and untouched while microscopic layers—thinner than a fraction of a cell—are gently reshaped.
             </p>
             <ul class="pillar-bullets">
               <li>
@@ -2465,18 +2502,18 @@
                   <td class="col-standard">
                     <div class="spec-indicator spec-standard">
                       <span class="spec-dash">—</span>
-                      <span>Phoropter Examination</span>
+                      <span>Standard "1 or 2?" Lens Exam</span>
                     </div>
-                    <div class="cell-primary-val">Subjective Eyeglass Rx</div>
-                    <div class="cell-secondary-val">Relies on patient feedback (&ldquo;lens 1 or lens 2&rdquo;). Measures general refractive error only, leaving higher-order aberrations unaddressed.</div>
+                    <div class="cell-primary-val">Basic Eyeglass Prescription</div>
+                    <div class="cell-secondary-val">Relies on you guessing which lens looks clearer ("1 or 2?"). Measures only your basic prescription, missing the tiny surface flaws (Higher-Order Aberrations) that cause night glare.</div>
                   </td>
                   <td class="col-conventional">
                     <div class="spec-indicator spec-limited">
                       <span class="spec-dash">—</span>
-                      <span>Snellen Wall Chart Only</span>
+                      <span>Standard Wall Chart Only</span>
                     </div>
-                    <div class="cell-primary-val">Standard Distance Vision</div>
-                    <div class="cell-secondary-val">Measures gross distance acuity only. Does not analyze corneal topography or subtle internal optical irregularities.</div>
+                    <div class="cell-primary-val">Basic Distance Vision</div>
+                    <div class="cell-secondary-val">Measures only basic distance sharpness on an eye chart. Does not map the surface shape of your cornea or tiny internal focus flaws.</div>
                   </td>
                 </tr>
                 <tr>
@@ -2489,8 +2526,8 @@
                       <svg class="spec-icon-svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                       <span>100% Blade-Free Femtosecond</span>
                     </div>
-                    <div class="cell-primary-val">Planar Micron-Accurate Precision</div>
-                    <div class="cell-secondary-val">Computer-guided infrared pulses construct a uniform, beveled flap in ~10 seconds. Zero physical blades; rapid biomechanical resealing.</div>
+                    <div class="cell-primary-val">Uniform, Computer-Guided Thickness</div>
+                    <div class="cell-secondary-val">Computer-guided light pulses create a smooth, uniform flap in ~10 seconds. Zero metal blades and a fast, stitch-free natural seal.</div>
                   </td>
                   <td class="col-standard">
                     <div class="spec-indicator spec-standard">
@@ -2505,8 +2542,8 @@
                       <span class="spec-dash">—</span>
                       <span>Mechanical Microkeratome</span>
                     </div>
-                    <div class="cell-primary-val">Oscillating Steel Blade</div>
-                    <div class="cell-secondary-val">A motorized handheld razor blade cuts tissue mechanically. Higher meniscus variation and prolonged epithelial recovery times.</div>
+                    <div class="cell-primary-val">Oscillating Metal Blade</div>
+                    <div class="cell-secondary-val">A motorized handheld metal blade cuts across the cornea mechanically, leading to less predictable flap thickness and slower surface healing.</div>
                   </td>
                 </tr>
 
@@ -2515,30 +2552,30 @@
                   <td colspan="4">
                     <div class="comp-category-title-pill">
                       <span class="category-pill-num">PHASE 02</span>
-                      <span class="category-pill-name">Intraoperative Safety &amp; 3D Motion Tracking</span>
+                      <span class="category-pill-name">Safety During Your Procedure &amp; 3D Eye Tracking</span>
                     </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="col-feature">
                     <span class="row-feature-title">Active Eye Tracking</span>
-                    <span class="row-feature-desc">Dynamic centration during laser ablation</span>
+                    <span class="row-feature-desc">Keeps the laser centered while reshaping your cornea</span>
                   </td>
                   <td class="highlight-column">
                     <div class="spec-indicator spec-optimal">
                       <svg class="spec-icon-svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                      <span>4,000 Hz 3D Iris Tracking</span>
+                      <span>3D Iris &amp; Motion Tracking</span>
                     </div>
-                    <div class="cell-primary-val">Full Cyclotorsional Compensation</div>
-                    <div class="cell-secondary-val">Actively tracks multi-axis pupil movement and automatically aligns for torsional rotation that occurs when lying flat.</div>
+                    <div class="cell-primary-val">Automatic Eye-Rotation Alignment</div>
+                    <div class="cell-secondary-val">When you lie down, your eye naturally rotates slightly. Our system locks onto your iris pattern and rotates your treatment plan to match.</div>
                   </td>
                   <td class="col-standard">
                     <div class="spec-indicator spec-standard">
                       <span class="spec-dash">—</span>
                       <span>2D Pupil Tracking</span>
                     </div>
-                    <div class="cell-primary-val">Planar (X/Y) Alignment Only</div>
-                    <div class="cell-secondary-val">Compensates for horizontal and vertical drift, but cannot adjust for rotational cyclotorsion while the patient is reclined.</div>
+                    <div class="cell-primary-val">Flat (Up/Down/Left/Right) Only</div>
+                    <div class="cell-secondary-val">Follows basic left-right and up-down movement, but cannot adjust for the natural rotation of your eye when you lie flat.</div>
                   </td>
                   <td class="col-conventional">
                     <div class="spec-indicator spec-limited">
@@ -2559,16 +2596,16 @@
                       <svg class="spec-icon-svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                       <span>Sub-Millisecond Auto-Pause</span>
                     </div>
-                    <div class="cell-primary-val">Instantaneous Beam Suspension</div>
-                    <div class="cell-secondary-val">If micro-saccadic eye movement exceeds safety limits, laser delivery halts instantaneously and resumes only when perfectly centered.</div>
+                    <div class="cell-primary-val">Instant Automatic Pause</div>
+                    <div class="cell-secondary-val">If even the tiniest involuntary eye movement moves outside the safe zone, the laser pauses instantly and resumes only when your eye is centered again.</div>
                   </td>
                   <td class="col-standard">
                     <div class="spec-indicator spec-standard">
                       <span class="spec-dash">—</span>
                       <span>Standard Motion Tolerance</span>
                     </div>
-                    <div class="cell-primary-val">Delayed Machine Response</div>
-                    <div class="cell-secondary-val">Wider movement thresholds; sudden saccadic movement may require the operating surgeon to pause delivery manually.</div>
+                    <div class="cell-primary-val">Slower Machine Response</div>
+                    <div class="cell-secondary-val">Wider movement limits; sudden eye movements may require the surgeon to pause the laser by hand.</div>
                   </td>
                   <td class="col-conventional">
                     <div class="spec-indicator spec-limited">
@@ -2599,24 +2636,24 @@
                       <svg class="spec-icon-svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                       <span>Higher-Order Correction</span>
                     </div>
-                    <div class="cell-primary-val">Preserves Contrast Sensitivity</div>
-                    <div class="cell-secondary-val">Ablation profile corrects spherical aberrations, coma, and trefoil—dramatically reducing night driving halos and starbursts.</div>
+                    <div class="cell-primary-val">Sharp Night Driving &amp; Contrast</div>
+                    <div class="cell-secondary-val">Custom laser reshaping smooths out microscopic surface flaws (Higher-Order Aberrations)—significantly reducing halos and starbursts around headlights at night.</div>
                   </td>
                   <td class="col-standard">
                     <div class="spec-indicator spec-standard">
                       <span class="spec-dash">—</span>
                       <span>Standard Correction Only</span>
                     </div>
-                    <div class="cell-primary-val">Baseline Distance Correction</div>
-                    <div class="cell-secondary-val">Corrects sphere and cylinder but does not treat microscopic surface aberrations, which can produce low-light haloing.</div>
+                    <div class="cell-primary-val">Basic Distance Correction</div>
+                    <div class="cell-secondary-val">Corrects your basic glasses number but leaves tiny surface irregularities untouched, which can cause halos in dim light.</div>
                   </td>
                   <td class="col-conventional">
                     <div class="spec-indicator spec-limited">
                       <span class="spec-dash">—</span>
-                      <span>Elevated Distortion Risk</span>
+                      <span>Higher Glare Risk</span>
                     </div>
-                    <div class="cell-primary-val">Higher Night Driving Irregularity</div>
-                    <div class="cell-secondary-val">Mechanical microkeratome cuts coupled with older ablation profiles are associated with higher rates of post-operative night glare.</div>
+                    <div class="cell-primary-val">More Night Driving Glare</div>
+                    <div class="cell-secondary-val">Mechanical blade cuts paired with older, non-custom laser patterns are linked to higher rates of nighttime glare and halos.</div>
                   </td>
                 </tr>
                 <tr>
@@ -2646,7 +2683,7 @@
                       <span>Per-Case Contract Doctors</span>
                     </div>
                     <div class="cell-primary-val">Visiting Surgeons Only</div>
-                    <div class="cell-secondary-val">High-volume corporate clinics frequently hire per-diem surgeons who arrive only for the procedure and have no post-operative relationship.</div>
+                    <div class="cell-secondary-val">High-volume corporate clinics frequently hire temporary, part-time surgeons who arrive only for the procedure and do not handle your follow-up care.</div>
                   </td>
                 </tr>
               </tbody>

@@ -1,17 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN"></script>
+    <meta charset="UTF-8" />
+    <!-- Google Tag Manager / Telemetry Architecture (Consolidated under GT-WKTZM5GN) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'G-71SK3LQF49');
-      gtag('config', 'GT-WKTZM5GN');
+      gtag('config', 'GT-WKTZM5GN', {
+        cookie_domain: 'lasik.maranoeye.com',
+        cookie_prefix: 'mec_lasik',
+        cookie_flags: 'SameSite=None;Secure'
+      });
       gtag('config', 'AW-18197167741');
       gtag('config', 'AW-17962563730');
+
+      // Defer non-critical telemetry script loading until after user interaction or requestIdleCallback
+      (function() {
+        var telemetryLoaded = false;
+        function loadTelemetry() {
+          if (telemetryLoaded) return;
+          telemetryLoaded = true;
+          var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+          for (var i = 0; i < events.length; i++) {
+            window.removeEventListener(events[i], loadTelemetry, { passive: true });
+          }
+          var gtmScript = document.createElement('script');
+          gtmScript.async = true;
+          gtmScript.src = 'https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN';
+          document.head.appendChild(gtmScript);
+        }
+
+        var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+        for (var i = 0; i < events.length; i++) {
+          window.addEventListener(events[i], loadTelemetry, { once: true, passive: true });
+        }
+
+        if ('requestIdleCallback' in window) {
+          window.addEventListener('DOMContentLoaded', function() {
+            window.requestIdleCallback(function() {
+              setTimeout(loadTelemetry, 1500);
+            }, { timeout: 3500 });
+          });
+        } else {
+          window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(loadTelemetry, 2500);
+          });
+        }
+      })();
     </script>
 
     <!-- Performance & Preconnect Hints -->
@@ -23,7 +59,6 @@
     <link rel="dns-prefetch" href="https://cdn.callrail.com" />
     <link rel="preload" as="image" href="./assets/wavescan_diagnostic_device.webp" type="image/webp" />
 
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2" />
     <link rel="alternate icon" type="image/png" href="./assets/marano-logo-dw0rx_0b.png" />
@@ -47,7 +82,10 @@
     <meta name="twitter:image" content="https://lasik.maranoeye.com/assets/lasik_24hr_recovery.webp" />
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet"></noscript>
     
     <link rel="stylesheet" href="./assets/index-DhXpI4H_.css?v=29">
 
@@ -107,14 +145,14 @@
         --bg-dark: #060911;
         --border-gold-subtle: rgba(226, 184, 87, 0.22);
         --accent-gold: #e2b857;
-        --accent-cyan: #00f0ff;
-        --accent-emerald: #10b981;
+        --accent-cyan: #38bdf8;
+        --accent-emerald: #e2b857;
         --text-primary: #ffffff;
         --text-secondary: #e2e8f0;
-        --text-muted: #94a3b8;
-        --font-serif: 'Plus Jakarta Sans', 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --text-muted: #b4c2d4;
+        --font-serif: 'Playfair Display', Georgia, serif;
         --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-        --font-display: 'Outfit', system-ui, sans-serif;
+        --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
       }
 
       body {
@@ -867,7 +905,7 @@
         color: #94a3b8;
       }
     </style>
-    <link rel="stylesheet" href="./assets/custom-styles.css?v=195">
+    <link rel="stylesheet" href="./assets/custom-styles.css?v=203">
   </head>
   <body>
     <!-- Persistent Floating Navbar -->
@@ -909,7 +947,7 @@
     <!-- Main Shell -->
     <main class="subpage-container" id="main-content">
       <header class="editorial-hero-header">
-        <span class="superiority-eyebrow">STEP-BY-STEP CLINICAL PROTOCOL &bull; RAPID BIOLOGICAL RECOVERY</span>
+        <span class="superiority-eyebrow">YOUR STEP-BY-STEP GUIDE &bull; FAST 24-HOUR RECOVERY</span>
         <h1 class="editorial-page-title">
           Your Procedure &amp; Recovery Journey <br />
           <span class="editorial-italic-accent">From 10-Second Laser to 24-Hour Clarity</span>
@@ -925,8 +963,8 @@
             <span class="telemetry-lbl">Blade-Free Laser / Eye</span>
           </div>
           <div class="telemetry-pill">
-            <span class="telemetry-val telemetry-val-cyan">0.25 µm</span>
-            <span class="telemetry-lbl">Microscopic Precision</span>
+            <span class="telemetry-val telemetry-val-cyan">0.25 Microns</span>
+            <span class="telemetry-lbl">100× Thinner Than Paper</span>
           </div>
           <div class="telemetry-pill">
             <span class="telemetry-val telemetry-val-emerald">100%</span>
@@ -971,7 +1009,7 @@
             <span class="stage-badge-tag stage-badge-purple">STAGE 02 • BLADE-FREE PREPARATION</span>
             <h3 class="stage-title">Step 2: Blade-Free Femtosecond Flap</h3>
             <p class="stage-desc">
-              Gentle numbing eye drops keep you completely comfortable, with no needles or injections. In just 10 seconds per eye, a computer-guided laser creates a micro-thin protective flap that shields your eye and naturally locks back into place.
+              Gentle numbing eye drops keep you completely comfortable, with no needles or injections. Using a computer-guided light laser (a blade-free femtosecond laser)—never a metal blade—your surgeon gently creates a paper-thin, hinged protective flap in just 10 seconds per eye.
             </p>
             <ul class="stage-bullets">
               <li><strong>What You Feel:</strong> Mild, gentle pressure for 10 seconds, with no blades or cutting.</li>
@@ -1040,7 +1078,7 @@
 
       <!-- Interactive 24-Hour Recovery Scrubber -->
       <section class="surgical-card-master" aria-labelledby="recovery-scrubber-title">
-        <span class="section-eyebrow-cyan">BIOLOGICAL HEALING SCRUBBER</span>
+        <span class="section-eyebrow-cyan">HOUR-BY-HOUR RECOVERY TIMELINE</span>
         <h2 id="recovery-scrubber-title" class="section-heading-editorial">Hour-by-Hour Recovery</h2>
         <p class="section-sub-editorial">
           Click through each recovery milestone below to see how quickly your vision returns, from your afternoon nap to next-day 20/20 clarity:

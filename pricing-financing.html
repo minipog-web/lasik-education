@@ -1,17 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN"></script>
+    <meta charset="UTF-8" />
+    <!-- Google Tag Manager / Telemetry Architecture (Consolidated under GT-WKTZM5GN) -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'G-71SK3LQF49');
-      gtag('config', 'GT-WKTZM5GN');
+      gtag('config', 'GT-WKTZM5GN', {
+        cookie_domain: 'lasik.maranoeye.com',
+        cookie_prefix: 'mec_lasik',
+        cookie_flags: 'SameSite=None;Secure'
+      });
       gtag('config', 'AW-18197167741');
       gtag('config', 'AW-17962563730');
+
+      // Defer non-critical telemetry script loading until after user interaction or requestIdleCallback
+      (function() {
+        var telemetryLoaded = false;
+        function loadTelemetry() {
+          if (telemetryLoaded) return;
+          telemetryLoaded = true;
+          var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+          for (var i = 0; i < events.length; i++) {
+            window.removeEventListener(events[i], loadTelemetry, { passive: true });
+          }
+          var gtmScript = document.createElement('script');
+          gtmScript.async = true;
+          gtmScript.src = 'https://www.googletagmanager.com/gtag/js?id=GT-WKTZM5GN';
+          document.head.appendChild(gtmScript);
+        }
+
+        var events = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'];
+        for (var i = 0; i < events.length; i++) {
+          window.addEventListener(events[i], loadTelemetry, { once: true, passive: true });
+        }
+
+        if ('requestIdleCallback' in window) {
+          window.addEventListener('DOMContentLoaded', function() {
+            window.requestIdleCallback(function() {
+              setTimeout(loadTelemetry, 1500);
+            }, { timeout: 3500 });
+          });
+        } else {
+          window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(loadTelemetry, 2500);
+          });
+        }
+      })();
     </script>
 
     <!-- Performance & Preconnect Hints -->
@@ -22,7 +58,6 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="https://cdn.callrail.com" />
 
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2" />
     <link rel="alternate icon" type="image/png" href="./assets/marano-logo-dw0rx_0b.png" />
@@ -46,7 +81,10 @@
     <meta name="twitter:image" content="https://lasik.maranoeye.com/assets/og-lasik.jpg" />
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet"></noscript>
     
     <!-- Core Design System & Custom Styles -->
     <link rel="stylesheet" href="./assets/index-DhXpI4H_.css?v=29">
@@ -99,14 +137,14 @@
         --border-gold-focus: rgba(226, 184, 87, 0.65);
         --accent-gold: #e2b857;
         --accent-gold-light: #f3d489;
-        --accent-cyan: #00f0ff;
-        --accent-emerald: #10b981;
+        --accent-cyan: #38bdf8;
+        --accent-emerald: #e2b857;
         --text-primary: #ffffff;
         --text-secondary: #e2e8f0;
-        --text-muted: #94a3b8;
-        --font-serif: 'Plus Jakarta Sans', 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --text-muted: #b4c2d4;
+        --font-serif: 'Playfair Display', Georgia, serif;
         --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-        --font-display: 'Outfit', system-ui, sans-serif;
+        --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
       }
 
       body {
@@ -759,7 +797,7 @@
         font-size: 0.8rem;
       }
     </style>
-    <link rel="stylesheet" href="./assets/custom-styles.css?v=195">
+    <link rel="stylesheet" href="./assets/custom-styles.css?v=203">
   </head>
   <body>
     <!-- Persistent Floating Navbar (Matches index.html) -->
@@ -849,7 +887,7 @@
             </li>
             <li class="feature-bullet">
               <span class="bullet-check">✓</span>
-              <span><strong>Dual-Laser Suite Fees:</strong> Both femtosecond flap &amp; STAR S4 IR excimer included</span>
+              <span><strong>Dual-Laser Procedure Fees:</strong> Includes both the blade-free flap laser and the STAR S4 IR® reshaping laser</span>
             </li>
             <li class="feature-bullet">
               <span class="bullet-check">✓</span>
@@ -954,7 +992,7 @@
         </div>
         <h2 id="trap-heading" class="trap-heading">The "$250 LASIK" Trap: What Discount Clinics Hide</h2>
         <p class="trap-body">
-          Commercial corporate laser discounters blanket the radio and internet with "$250 per eye" advertisements. However, independent audits show that <strong>less than 1% of patients actually qualify for that advertised price</strong>. That teaser rate only applies to patients with nearly perfect vision (&lt; -1.00 diopter) and zero astigmatism.
+          Commercial corporate laser discounters blanket the radio and internet with "$250 per eye" advertisements. However, independent audits show that <strong>less than 1% of patients actually qualify for that advertised price</strong>. That teaser rate only applies to patients with a very mild prescription (under -1.00 diopter, the unit used to measure lens strength) and zero astigmatism.
         </p>
         <p class="trap-body-last">
           Once in their office, patients discover that blade-free lasers, custom wavefront tracking, post-op visits, and enhancement warranties all cost extra. Those add-ons can push the final bill above $5,000, often with a rotating contractor surgeon. At Marano Eye Care, your pricing is transparent, fixed, and all-inclusive.
